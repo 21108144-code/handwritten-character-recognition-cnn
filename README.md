@@ -2,8 +2,6 @@
 
 A Deep Learning application that recognizes handwritten digits (MNIST) and characters (EMNIST) using a Convolutional Neural Network (CNN). Built with PyTorch and Streamlit.
 
-![Demo](https://via.placeholder.com/800x400?text=Streamlit+App+Demo+Screenshot)
-*(You can replace this with a real screenshot of your app)*
 
 ## Features
 - **Dual Dataset Support**: Trained on both MNIST (digits 0-9) and EMNIST (letters A-Z, a-z).
@@ -15,7 +13,7 @@ A Deep Learning application that recognizes handwritten digits (MNIST) and chara
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/yourusername/handwritten-character-recognition-cnn.git
+   git clone (https://github.com/21108144-code/handwritten-character-recognition-cnn).git
    cd handwritten-character-recognition-cnn
    ```
 
